@@ -6,7 +6,7 @@
   "exports": "./index.js",
   "files": ["index.js", "generate.mjs"],
   "license": "MIT",
-  "repository": "github:hostlinku/hostlinku-opencode-starter",
+  "repository": "github:hostlinku/opencode-starter",
   "dependencies": {
     "@opencode/plugin": "2.6.7"
   }

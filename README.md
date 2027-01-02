@@ -10,7 +10,7 @@ In OpenCode **2**, install the [GitHub release](https://github.com/hostlinku/ope
 opencode plugin add github:hostlinku/opencode-starter#v0.1.4
 ```
 
-The plugin enables image, PDF, and video attachments for models marked `vision`, `file-input`/`pdf-input`, or `video` respectively in the Hostlinku catalog, and Low/High/Max reasoning variants for models marked `reasoning`. If you pinned an older tag, replace it with `v0.1.4` in your global `opencode.json` or `opencode.jsonc` and run `opencode reload`.
+The plugin enables image, PDF, and video attachments for models marked `vision`, `file-input`/`pdf-input`, or `video` respectively in the Hostlinku catalog, and Low/High/Max reasoning variants for models marked `reasoning`. Existing installs using `github:hostlinku/hostlinku-opencode-starter#v0.1.4` continue to work via GitHub redirect. When upgrading from an older tag (such as `#v0.1.1`) or replacing the old repository string, re-run the official `setup.hostlinku.com` installer or run `opencode plugin remove <old-specifier>` before adding `github:hostlinku/opencode-starter#v0.1.4` so `"plugins"` does not contain duplicate `hostlinku.catalog` entries, then run `opencode reload`.
 
 Open `/connect`, select **Hostlinku**, and enter your Hostlinku API key. You can also start OpenCode with `HOSTLINKU_API_KEY` in its environment. The plugin reloads the catalog when you connect or switch keys. If you already use a generated Hostlinku config, remove its `provider.hostlinku` entry before enabling the plugin. Other provider settings can stay in place.
 
